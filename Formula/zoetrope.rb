@@ -1,28 +1,28 @@
 class Zoetrope < Formula
   desc "Watch a Claude Code session as a live flow graph"
   homepage "https://github.com/furkankly/zoetrope"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/furkankly/zoetrope/releases/download/v0.1.0/zoetrope-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "e7856eadbf086164b8cb1373cc27d8800b5b33243ca15e890f6e09f995fe00cd"
+      url "https://github.com/furkankly/zoetrope/releases/download/v0.2.0/zoetrope-0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "4b47f7b440a8314a18735a8964a5137ea3ea7c53bde5cca031cf8d1a4c15e413"
     end
     on_intel do
-      url "https://github.com/furkankly/zoetrope/releases/download/v0.1.0/zoetrope-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "e3aa8580c70dad2941c4d80d58497498d3ba98c59d530907a728c603bdc1c92e"
+      url "https://github.com/furkankly/zoetrope/releases/download/v0.2.0/zoetrope-0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "920d506c081dfa621325e994ec45cf490f7572b371f39e56a87b4e8bb6caebd2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/furkankly/zoetrope/releases/download/v0.1.0/zoetrope-0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "960feb6a3ccf7f3ca87276d35e9e6cc27b4ba1206e3675ec085021cf9e3265d0"
+      url "https://github.com/furkankly/zoetrope/releases/download/v0.2.0/zoetrope-0.2.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "364142829c15beed1c81695b85433e3994fd8b5b2c49ccd326b3d4722e9f331b"
     end
     on_intel do
-      url "https://github.com/furkankly/zoetrope/releases/download/v0.1.0/zoetrope-0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c0b3841f2679c5097e3083941ce1910253e02739b0b480713f7b5bb3eaadef5e"
+      url "https://github.com/furkankly/zoetrope/releases/download/v0.2.0/zoetrope-0.2.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "62e73697984c1228c55367a224598374a241d3638881af88949929ea33eb5bef"
     end
   end
 
