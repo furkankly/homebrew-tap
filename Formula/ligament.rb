@@ -1,28 +1,28 @@
 class Ligament < Formula
   desc "Graph a coding agent draws, that you can rewire and hand back"
   homepage "https://ligament.furkankly.dev"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/furkankly/ligament/releases/download/v0.1.0/ligament-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "9af3f53f080583931607c63a07af2520728afbba8a546117f9da68da4ca94f4f"
+      url "https://github.com/furkankly/ligament/releases/download/v0.1.1/ligament-0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "7d5216548ef3e34d57f5116efafb6275cd1c44a10ca3f09d83ed87fe852ea384"
     end
     on_intel do
-      url "https://github.com/furkankly/ligament/releases/download/v0.1.0/ligament-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "498d77c224bae637de62c76b26853c4c5cd134f57eed669f5aff2bb575441fff"
+      url "https://github.com/furkankly/ligament/releases/download/v0.1.1/ligament-0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "80558d5e1b81c73e74fec46d3ae874c7aee39a75806696f17cbb0fcd55c7b92b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/furkankly/ligament/releases/download/v0.1.0/ligament-0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "0a9568e3a192ab7d21e98116514aa336b6c3eee92d1141fd907849d6b8c337c7"
+      url "https://github.com/furkankly/ligament/releases/download/v0.1.1/ligament-0.1.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "291607f397b16817fbfc87a95c837e54e7e174478bf3d3a4f6b47b05896861a0"
     end
     on_intel do
-      url "https://github.com/furkankly/ligament/releases/download/v0.1.0/ligament-0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "cfe033f30b4ee033a9f4a0176c6aea4e982216d4cf2a369bf580e470d5fb4a79"
+      url "https://github.com/furkankly/ligament/releases/download/v0.1.1/ligament-0.1.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "090c666847a8500758c8bf76c6b34b30e3b437811b4e65a61d5c4f0ffeb152e4"
     end
   end
 
